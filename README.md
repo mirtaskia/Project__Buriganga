@@ -5,7 +5,7 @@
 <h1 align="center">Buriganga River Pollution &amp; Priority Zone GIS</h1>
 
 <p align="center">
-  A QGIS mapping project for visualizing pollution pressure, riverbank risk, community exposure, and priority intervention zones along the Buriganga River corridor from Sadarghat to Babubazar Bridge.
+  A QGIS mapping project for visualizing pollution pressure community exposure, and priority intervention zones along the Buriganga River corridor from Sadarghat to Babubazar Bridge.
 </p>
 
 <p align="center">
